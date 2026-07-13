@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro / Contacto — LOMAS Gym</title>
+  <meta name="description" content="Regístrate en LOMAS Gym o contáctanos. Formulario con validación en tiempo real.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html" aria-label="LOMAS Gym inicio">
+        <span class="logo-mark" aria-hidden="true"></span>
+        LOMAS
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="menu" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="planes.html">Planes</a>
+        <a href="clases.html">Clases</a>
+        <a href="contacto.html" class="nav-cta active">Registro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1?auto=format&fit=crop&w=1600&q=80"
+          alt=""
+          width="1600"
+          height="900">
+      </div>
+      <div class="container">
+        <p class="eyebrow" style="color:rgba(255,255,255,0.7)">Únete</p>
+        <h1>Registro</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <aside class="contact-panel reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2 class="section-title">Hablemos</h2>
+          <p class="lead">Completa el formulario y te respondemos en menos de 24 horas. También puedes visitarnos o escribirnos directamente.</p>
+          <ul class="contact-list">
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
+              <div>
+                <strong>Dirección</strong>
+                <span>Av. Reforma 240, Col. Juárez, CDMX</span>
+              </div>
+            </li>
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4V6z" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2"/></svg>
+              <div>
+                <strong>Email</strong>
+                <span>hola@lomasgym.com</span>
+              </div>
+            </li>
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4h3l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v3a2 2 0 01-2 2A15 15 0 014 6a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              <div>
+                <strong>Teléfono</strong>
+                <span>+52 55 1234 5678</span>
+              </div>
+            </li>
+            <li>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2"/></svg>
+              <div>
+                <strong>Horario</strong>
+                <span>Lun–Vie 5:30–23:00 · Sáb–Dom 7:00–20:00</span>
+              </div>
+            </li>
+          </ul>
+        </aside>
+
+        <div class="form-card reveal">
+          <h2 class="section-title" style="font-size:2.2rem">Formulario de registro</h2>
+          <p class="lead" style="margin-bottom:1.5rem">Todos los campos con * son obligatorios. La validación se realiza con JavaScript.</p>
+
+          <form id="registro-form" action="#" method="post" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nombre">Nombre completo <span class="req">*</span></label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Ej. Laura Gómez" required>
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Correo electrónico <span class="req">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@correo.com" required>
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="telefono">Teléfono <span class="req">*</span></label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="55 1234 5678" required>
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="plan">Plan de interés <span class="req">*</span></label>
+                <select id="plan" name="plan" required>
+                  <option value="">Selecciona un plan</option>
+                  <option value="basico">Básico — $599/mes</option>
+                  <option value="plus">Plus — $899/mes</option>
+                  <option value="elite">Elite — $1,299/mes</option>
+                  <option value="visita">Solo visita / información</option>
+                </select>
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group full">
+                <label for="mensaje">Mensaje (opcional)</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos tu objetivo o preferencia de horario…"></textarea>
+                <span class="error-msg" role="alert"></span>
+              </div>
+
+              <div class="form-group full">
+                <div class="checkbox-group">
+                  <input type="checkbox" id="terminos" name="terminos" required>
+                  <label for="terminos">Acepto los términos de uso y el aviso de privacidad. <span class="req">*</span></label>
+                </div>
+                <span class="error-msg" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enviar registro</button>
+              <button type="reset" class="btn btn-dark">Limpiar</button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span> LOMAS</a>
+          <p>Gimnasio urbano orientado a resultados. Fuerza, movilidad y comunidad en un solo lugar.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explorar</h4>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="planes.html">Planes</a>
+          <a href="clases.html">Clases</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="mailto:hola@lomasgym.com">hola@lomasgym.com</a>
+          <a href="tel:+525512345678">+52 55 1234 5678</a>
+          <p style="margin-top:0.75rem;font-size:0.92rem;">Av. Reforma 240, Ciudad de México</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> LOMAS Gym. Todos los derechos reservados.</p>
+        <div class="socials" aria-label="Redes sociales">
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v7h3v-7h2.5l.5-3H14V9z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-2.2-.2-3.6-.4-4.4-.2-.8-.8-1.4-1.5-1.6C18.8 5.6 12 5.6 12 5.6s-6.8 0-8.1.4c-.7.2-1.3.8-1.5 1.6C2.2 8.4 2 9.8 2 12s.2 3.6.4 4.4c.2.8.8 1.4 1.5 1.6 1.3.4 8.1.4 8.1.4s6.8 0 8.1-.4c.7-.2 1.3-.8 1.5-1.6.2-.8.4-2.2.4-4.4zM10 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/validation.js"></script>
+</body>
+</html>
